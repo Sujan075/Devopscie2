@@ -2,9 +2,12 @@
 package com.example.Devopscie2;
 public class App {
 
-    public int add(int a, int b) {
-        return a + b;
-    }
+	public int add(int a, int b) {
+
+	    int unusedValue = 100;
+
+	    return a + b;
+	}
 
     public int subtract(int a, int b) {
         return a - b;
